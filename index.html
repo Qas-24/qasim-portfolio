@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="الموقع الشخصي لقاسم: نبذة مختصرة، المهارات، أبرز الدورات والشهادات، أحدث المشاريع، وطرق التواصل المباشر.">
+  <title>قاسم عبدالله | السيرة الذاتية</title>
+
+  <!-- مكتبة Bootstrap 5 نسخة RTL -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+  <!-- أيقونات Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- خط Cairo من Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- مكتبة حركات التمرير AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- ملف التنسيقات المشترك لجميع صفحات الموقع -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <!-- =========================================================
+       شاشة الترحيب عند فتح الموقع لأول مرة (تُظهر اسم قاسم)
+       يمكنك تعديل الاسم أو العبارة الترحيبية من هنا مباشرة.
+       ========================================================= -->
+  <div id="introLoader" class="intro-loader" role="status" aria-live="polite">
+    <div class="intro-loader-inner">
+      <span class="intro-kicker">أهلاً بك في السيرة الذاتية ومعرض الأعمال</span>
+      <h1 class="intro-name"> قاسم عبدالله</h1>
+      <div class="intro-bar"><span></span></div>
+    </div>
+  </div>
+  <!-- =========================================================
+       بداية شريط التنقل العلوي (Navbar)
+       لإضافة زر صفحة جديدة مستقبلاً: انسخ أحد عناصر <li class="nav-item">
+       وعدّل الرابط href والنص وسمتي data-transition-title وdata-transition-desc.
+       لحذف أي زر: احذف عنصر <li> الخاص به فقط.
+       ========================================================= -->
+  <nav class="navbar navbar-expand-lg fixed-top" aria-label="التنقل الرئيسي">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"
+         data-transition-title="الرئيسية"
+         data-transition-desc="العودة إلى الصفحة الرئيسية لموقع قاسم">قاسم عبدالله<span>.</span></a>
+
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="فتح القائمة">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <!-- زر صفحة: الرئيسية -->
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html" aria-current="page"
+               data-transition-title="الرئيسية"
+               data-transition-desc="نبذة سريعة عن قاسم وأبرز المهارات والشهادات والمشاريع">الرئيسية</a>
+          </li>
+          <!-- زر صفحة: من أنا -->
+          <li class="nav-item">
+            <a class="nav-link" href="about.html"
+               data-transition-title="من أنا"
+               data-transition-desc=" النبذة الشخصية والتخصص واللغات وطرق التواصل المباشرة مع قاسم عبدالله">من أنا</a>
+          </li>
+          <!-- زر صفحة: دوراتي -->
+          <li class="nav-item">
+            <a class="nav-link" href="courses.html"
+               data-transition-title="دوراتي وشهاداتي"
+               data-transition-desc="استعراض الشهادات التعليمية ودورات اللغات والبرمجة والحاسب وورش العمل">دوراتي</a>
+          </li>
+          <!-- زر صفحة: مهاراتي -->
+          <li class="nav-item">
+            <a class="nav-link" href="skills.html"
+               data-transition-title="مهاراتي"
+               data-transition-desc="بعض من الأشياء التي أجيد عملها ولا امتلك شهادات او دورات لها سوى بعض الاساسيات لعملها ">مهاراتي</a>
+          </li>
+          <!-- زر صفحة: هواياتي -->
+          <li class="nav-item">
+            <a class="nav-link" href="hobbies.html"
+               data-transition-title="هواياتي"
+               data-transition-desc=" بعض الأشياء التي اقضي بها معضم وقتي بعيد عن البرمجه والعمل ">هواياتي</a>
+          </li>
+          <!-- زر صفحة: مشاريعي -->
+          <li class="nav-item">
+            <a class="nav-link" href="projects.html"
+               data-transition-title="مشاريعي"
+               data-transition-desc="الآن سوف تفتح صفحة مشاريعي وفيها الأعمال والتطبيقات التي قمت ببرمجتها">مشاريعي</a>
+          </li>
+        </ul>
+
+        <!-- زر تواصل معي: ينقل مباشرة إلى قسم التواصل في آخر الصفحة الرئيسية -->
+        <a href="#contact" class="btn main-btn">
+          تواصل معي <i class="bi bi-chat-dots ms-1"></i>
+        </a>
+      </div>
+    </div>
+  </nav>
+  <!-- نهاية شريط التنقل العلوي -->
+
+  <!-- =========================================================
+       القسم الأول: الواجهة الرئيسية (Hero)
+       تحتوي على نبذة مختصرة عن قاسم وزر المشاريع وزر السيرة الذاتية
+       وأيقونات التواصل المباشر (LinkedIn / GitHub / البريد الإلكتروني).
+       ========================================================= -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="row align-items-center g-4">
+
+        <div class="col-lg-7" data-aos="fade-left">
+          <span class="welcome">
+            <i class="bi bi-stars"></i>
+            مرحباً بك في موقعي الشخصي
+          </span>
+
+          <h1>أنا <span>قاسم</span></h1>
+          <h2><span id="typing"></span></h2>
+
+          <p>
+            مهتم بالتقنية وتطوير التطبيقات والمواقع، أجمع بين المهارات البرمجية
+            (مثل <strong>Flutter</strong> و<strong>Dart</strong> وتطوير الويب)
+            والمهارات العملية والتواصلية مثل لغة الإشارة والعمل اليدوي المنظم.
+            أطوّر مشاريع تطبيقية وأحرص على التعلم المستمر عبر الدورات وورش العمل.
+          </p>
+
+          <!-- أزرار الواجهة الرئيسية -->
+          <div class="hero-buttons">
+            <!-- ينقل مباشرة إلى صفحة المشاريع الكاملة -->
+            <a href="projects.html" class="btn main-btn"
+               data-transition-title="مشاريعي"
+               data-transition-desc="الآن سوف تفتح صفحة مشاريعي وفيها كل الأشياء التي سويتها وتطبيقات من برمجتي">
+              اكتشف أعمالي <i class="bi bi-arrow-left ms-1"></i>
+            </a>
+
+            <!-- يفتح نافذة تعرض صورة السيرة الذاتية (عربي / إنجليزي أو صورة واحدة) -->
+            <button type="button" class="btn outline-btn" id="openCvBtn">
+              السيرة الذاتية <i class="bi bi-file-earmark-image ms-1"></i>
+            </button>
+          </div>
+
+          <!-- أيقونات الحسابات المباشرة (استبدل الروابط بحساباتك الحقيقية) -->
+          <div class="social-links" aria-label="حسابات التواصل">
+            <a href="https://www.linkedin.com/in/قاسم-عبد-الله-625009444" target="_blank" rel="noopener noreferrer" aria-label="حساب LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://github.com/Qas-24" target="_blank" rel="noopener noreferrer" aria-label="حساب GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+            <a href="mailto: qasmaltryky1@gmail.com" aria-label="إرسال بريد إلكتروني">
+              <i class="bi bi-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-5 text-center" data-aos="zoom-in">
+          <div class="profile-wrapper">
+            <div class="profile-glow"></div>
+            <img src="assets/profile.jpg" class="profile-img"
+                 alt="الصورة الشخصية لقاسم"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="profile-placeholder" aria-hidden="true">
+              <i class="bi bi-person"></i>
+            </div>
+            <div class="floating-card">
+              <i class="bi bi-phone"></i>
+              APP &amp; GAMES &amp; Web Developer
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       القسم الثاني: ملخص سريع (نبذة + اهتمامات + روابط الصفحات)
+       ========================================================= -->
+  <section id="about-preview" class="alt-surface">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <span>نظرة سريعة</span>
+        <h2>نبذة عني واهتماماتي</h2>
+        <p>ملخص مركز يسهّل على الزائر ومسؤول التوظيف الوصول لأهم أقسام ملفي</p>
+      </div>
+
+      <div class="about-box" data-aos="fade-up">
+        <p>
+          أنا <strong>قاسم</strong>، أركّز على بناء تطبيقات عملية وواجهات سهلة الاستخدام،
+          وأوازن بين المعرفة التقنية والمهارات التطبيقية والحياتية التي تعزز العمل الجماعي
+          وحل المشكلات. تضم اهتماماتي تطوير تطبيقات الجوال بـ Flutter، وتصميم مواقع الويب،
+          وتعلم اللغات، ومهارات التواصل الشامل كـ لغة الإشارة، إلى جانب الأعمال الحرفية والتقنية.
+        </p>
+
+        <!-- بطاقات أرقام حقيقية مطابقة لأقسام الموقع -->
+        <div class="stats">
+          <div class="stat-box">
+            <h3>5+</h3>
+            <p>مشاريع موثّقة</p>
+          </div>
+          <div class="stat-box">
+            <h3>14+</h3>
+            <p>مهارة مصنّفة</p>
+          </div>
+          <div class="stat-box">
+            <h3>18+</h3>
+            <p>هواية واهتماماً</p>
+          </div>
+        </div>
+
+        <div class="section-cta">
+          <a href="about.html" class="btn outline-btn"
+             data-transition-title="من أنا"
+             data-transition-desc="النبذة الشخصية ومعلومات التواصل واللغات التي يمتلكها قاسم عبدالله">
+            المزيد عني ومعلوماتي الشخصية <i class="bi bi-arrow-left ms-1"></i>
+          </a>
+          <a href="hobbies.html" class="btn outline-btn"
+             data-transition-title="هواياتي"
+             data-transition-desc="بعض الأشياء التي اقضي بها معضم وقتي بعيد عن البرمجه والعمل ">
+            تصفح هواياتي <i class="bi bi-stars ms-1"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       القسم الثالث: مختصر مهاراتي (بمستويات لفظية واضحة بدون نسب مئوية)
+       لعرض المهارات الـ 14 كاملة ينتقل الزائر إلى صفحة skills.html
+       ========================================================= -->
+  <section id="skills-preview">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <span>ملخص الكفاءات</span>
+        <h2>أبرز مهاراتي</h2>
+        <p>مهارات قمت بتعلمها وتطويرها عن طريق وسائل متعدده</p>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-md-6 col-lg-3" data-aos="fade-up">
+          <div class="summary-skill-card">
+            <i class="bi bi-phone"></i>
+            <h5>Flutter &amp; Dart</h5>
+            <span class="level-badge level-very-good">جيد جداً</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up">
+          <div class="summary-skill-card">
+            <i class="bi bi-code-square"></i>
+            <h5>HTML &amp; CSS</h5>
+            <span class="level-badge level-very-good">جيد جدا</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up">
+          <div class="summary-skill-card">
+            <i class="bi bi-hand-index-thumb"></i>
+            <h5>لغة الإشارة</h5>
+            <span class="level-badge level-good">جيد</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="fade-up">
+          <div class="summary-skill-card">
+            <i class="bi bi-tools"></i>
+            <h5>النجارة والكهرباء</h5>
+            <span class="level-badge level-very-good"> جيد جدا</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-cta" data-aos="fade-up">
+        <a href="skills.html" class="btn main-btn"
+           data-transition-title="مهاراتي"
+           data-transition-desc="بعض من الأشياء التي أجيد عملها ولا امتلك شهادات او دورات لها سوى بعض الاساسيات لعملها">
+          عرض جميع المهارات <i class="bi bi-arrow-left ms-1"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       القسم الرابع: مختصر أبرز الدورات والشهادات
+       لعرض جميع الأقسام والشهادات ينتقل الزائر إلى صفحة courses.html
+       ========================================================= -->
+  <section id="courses-preview" class="alt-surface">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <span>التأهيل والتطوير</span>
+        <h2>أبرز الدورات والشهادات</h2>
+        <p>مختارات سريعة، ويمكنك استعراض جميع الأقسام والشهادات في صفحة الدورات</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+          <div class="certificate-card">
+            <img src="assets/certificates/5.png" alt="شهادة دورة Flutter و Dart">
+            <div class="certificate-content">
+              <span class="mini-cat">دورات لغات البرمجة</span>
+              <h5><i class="bi bi-award"></i> دورة Flutter ولغة Dart</h5>
+              <p>تطوير تطبيقات الجوال متعددة المنصات وبناء واجهات تفاعلية متكاملة.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+          <div class="certificate-card">
+            <img src="assets/certificates/6.jpg" alt="شهادة الكلية">
+            <div class="certificate-content">
+              <span class="mini-cat">شهادات جهات التعليم</span>
+              <h5><i class="bi bi-mortarboard"></i> شهادة الكلية</h5>
+              <p>المؤهل الأكاديمي الأساسي ضمن قسم الشهادات التعليمية والتكريم.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+          <div class="certificate-card">
+            <img src="assets/certificates/23.png" alt="شهادة اللغة الإنجليزية من الكلية">
+            <div class="certificate-content">
+              <span class="mini-cat">دورات اللغات</span>
+              <h5><i class="bi bi-translate"></i> اللغة الإنجليزية من الكلية</h5>
+              <p>تأهيل لغوي أكاديمي مدعوم بدورات الاستماع ومهارات المحادثة.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-cta" data-aos="fade-up">
+        <a href="courses.html" class="btn main-btn"
+           data-transition-title="دوراتي وشهاداتي"
+           data-transition-desc="عرض جميع الأقسام: التعليم، اللغات، لغات البرمجة، الحاسب، ورش العمل، والشهادات المتنوعة">
+          عرض كل الدورات والشهادات <i class="bi bi-arrow-left ms-1"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       القسم الخامس: مختصر أحدث المشاريع
+       لعرض المشاريع الـ 7 كاملة مع صورها ينتقل الزائر إلى projects.html
+       ========================================================= -->
+  <section id="projects-preview">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <span>نماذج من أعمالي</span>
+        <h2>أحدث المشاريع</h2>
+        <p>نبذة مختصرة عن آخر المشاريع، مع تفاصيل وصور متعددة لكل مشروع في صفحة المشاريع</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+          <div class="project-card">
+            <img src="assets/projects/p2.jpg" alt="تطبيق السيرة الذاتية بـ Flutter">
+            <div class="project-content">
+              <h5>تطبيق السيرة الذاتية بـ Flutter</h5>
+              <p>تطبيق جوال يعرض السيرة الذاتية والمهارات والمشاريع بواجهة عربية متجاوبة.</p>
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+		<span class="tag">Local Storage</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+          <div class="project-card">
+            <img src="assets/projects/p6.jpg" alt="موقع معرض الأعمال الشخصي">
+            <div class="project-content">
+              <h5>موقع السيرة الذاتية</h5>
+              <p>موقع ويب متكامل يفصل كل قسم في صفحة مستقلة.</p>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+          <div class="project-card">
+            <img src="assets/projects/10.jpg" alt="منصة تنظيم الدورات والشهادات">
+            <div class="project-content">
+              <h5>تطبيق تنظيم المهام</h5>
+              <p>تطبيق بسيط يحتوي على صفحات متنوعه تلبي جميع احتياجاتي في تطبيق واحد.</p>
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+		  <span class="tag">Local Storage</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-cta" data-aos="fade-up">
+        <a href="projects.html" class="btn main-btn"
+           data-transition-title="مشاريعي"
+           data-transition-desc="الآن سوف تفتح صفحة مشاريعي وفيها كل الأشياء التي سويتها وتطبيقات من برمجتي">
+          استعراض جميع المشاريع <i class="bi bi-arrow-left ms-1"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       القسم السادس: تواصل معي (في آخر الصفحة الرئيسية)
+       يتيح التواصل المباشر عبر البريد الإلكتروني أو الواتساب
+       ========================================================= -->
+  <section id="contact" class="alt-surface">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <span>لنتواصل معاً</span>
+        <h2>تواصل معي</h2>
+        <p>يمكنك مراسلتي مباشرة عبر البريد الإلكتروني أو عبر الواتساب</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-5" data-aos="fade-left">
+          <div class="contact-box h-100">
+            <!-- استبدل البريد ورقم الواتساب ببياناتك الحقيقية -->
+            <a class="contact-info contact-link-row" href="mailto: qasmaltryky1@gmail.com">
+              <i class="bi bi-envelope"></i>
+              <div>
+                <h6>البريد الإلكتروني</h6>
+                <p>qasmaltryky1@gmail</p>
+              </div>
+            </a>
+
+            <a class="contact-info contact-link-row" href="https://wa.me/966535540932" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-whatsapp"></i>
+              <div>
+                <h6>الواتساب المباشر</h6>
+                <p>+966 535540932</p>
+              </div>
+            </a>
+
+            <div class="contact-info">
+              <i class="bi bi-geo-alt"></i>
+              <div>
+                <h6>الموقع</h6>
+                <p>الأحساء - المملكة العربية السعودية</p>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2 mt-4">
+              <a href="mailto:qasmaltryky1@gmail" class="btn main-btn flex-grow-1">
+                <i class="bi bi-envelope ms-1"></i> مراسلة عبر البريد
+              </a>
+              <a href="https://wa.me/966535540932" target="_blank" rel="noopener noreferrer" class="btn whatsapp-btn flex-grow-1">
+                <i class="bi bi-whatsapp ms-1"></i> مراسلة عبر واتساب
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7" data-aos="fade-right">
+          <div class="contact-box">
+            <form id="contactForm" data-email="your@email.com" data-whatsapp="9665XXXXXXXX">
+              <input type="text" id="name" class="form-control" placeholder="اسمك الكريم" required>
+              <input type="email" id="email" class="form-control" placeholder="بريدك الإلكتروني" required>
+              <input type="text" id="subject" class="form-control" placeholder="موضوع الرسالة" required>
+              <textarea id="message" rows="5" class="form-control" placeholder="اكتب رسالتك هنا..." required></textarea>
+
+              <div class="d-flex flex-column flex-sm-row gap-2">
+                <button type="submit" class="btn main-btn flex-grow-1">
+                  إرسال عبر البريد <i class="bi bi-send ms-1"></i>
+                </button>
+                <button type="button" id="sendWhatsappBtn" class="btn whatsapp-btn flex-grow-1">
+                  إرسال عبر الواتساب <i class="bi bi-whatsapp ms-1"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       نافذة معاينة السيرة الذاتية (صورة واحدة أو صورتان: عربي / إنجليزي)
+       ملاحظة: إذا كانت لديك صورة سيرة ذاتية واحدة فقط، احذف زر التبويب الثاني
+       وغيّر مسار الصورة الأولى في src إلى اسم ملفك داخل assets/cv/.
+       ========================================================= -->
+ <div id="cvModal" class="custom-modal" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle" hidden>
+  <div class="custom-modal-backdrop" data-close-modal></div>
+  <div class="custom-modal-dialog cv-dialog">
+    <div class="cv-modal-header">
+      <div>
+        <h4 id="cvModalTitle" class="mb-1">السيرة الذاتية — لقاسم عبدالله</h4>
+        <p class="mb-0 text-muted-custom">اختر النسخة المطلوبة للمعاينة أو التحميل المباشر</p>
+      </div>
+      <button type="button" class="modal-close-btn static-close" data-close-modal aria-label="إغلاق">
+        <i class="bi bi-x-lg"></i>
+      </button>
+    </div>
+
+    <div class="cv-tabs" role="tablist" aria-label="نسخ السيرة الذاتية">
+      <button type="button" class="cv-tab active" role="tab" aria-selected="true"
+              data-cv-src="assets/cv/ar.jpg"
+              data-cv-alt="صورة السيرة الذاتية لقاسم باللغة العربية"
+              data-cv-download="assets/cv/ar.jpg">
+        <i class="bi bi-file-earmark-person"></i> السيرة الذاتية (عربي)
+      </button>
+
+      <button type="button" class="cv-tab" role="tab" aria-selected="false"
+              data-cv-src="assets/cv/en.svg"
+              data-cv-alt="صورة السيرة الذاتية لقاسم باللغة الإنجليزية"
+              data-cv-download="assets/cv/en.svg">
+        <i class="bi bi-translate"></i> السيرة الذاتية (English)
+      </button>
+    </div>
+
+    <div class="cv-zoom-controls" aria-label="التحكم في التكبير">
+      <button type="button" id="cvZoomOut" class="btn outline-btn btn-sm" aria-label="تصغير">
+        <i class="bi bi-zoom-out"></i>
+      </button>
+      <span id="cvZoomLevel" dir="ltr">100%</span>
+      <button type="button" id="cvZoomIn" class="btn outline-btn btn-sm" aria-label="تكبير">
+        <i class="bi bi-zoom-in"></i>
+      </button>
+      <button type="button" id="cvZoomReset" class="btn outline-btn btn-sm" aria-label="إعادة الضبط">
+        100%
+      </button>
+    </div>
+
+    <div class="cv-preview-frame" id="cvPreviewFrame" dir="ltr">
+      <img id="cvPreviewImg" src="assets/cv/ar.jpg" alt="صورة السيرة الذاتية لقاسم باللغة العربية" draggable="false">
+    </div>
+
+    <div class="cv-modal-footer">
+      <a id="cvDownloadLink" href="assets/cv/ar.jpg" download class="btn main-btn">
+        تحميل النسخة المعروضة <i class="bi bi-download ms-1"></i>
+      </a>
+      <button type="button" class="btn outline-btn" data-close-modal>إغلاق</button>
+    </div>
+  </div>
+</div>
+
+<style>
+  #cvModal .cv-zoom-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 8px 0;
+  }
+
+  #cvModal #cvZoomLevel {
+    min-width: 52px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+
+  #cvModal #cvPreviewFrame {
+    display: block !important;
+    direction: ltr !important;
+    position: relative;
+    overflow: auto !important;
+    width: 100%;
+    height: 70vh;
+    max-height: 70vh;
+    padding: 8px;
+    box-sizing: border-box;
+    cursor: zoom-in;
+    touch-action: pan-x pan-y pinch-zoom;
+  }
+
+  #cvModal #cvPreviewFrame.is-zoomed {
+    cursor: grab;
+  }
+
+  #cvModal #cvPreviewFrame.is-dragging {
+    cursor: grabbing;
+    user-select: none;
+  }
+
+  #cvModal #cvPreviewImg {
+    display: block !important;
+    margin: 0 auto !important;
+    max-width: none !important;
+    max-height: none !important;
+    height: auto !important;
+    object-fit: initial !important;
+    transform: none !important;
+  }
+</style>
+
+<script>
+  (() => {
+    const frame = document.getElementById('cvPreviewFrame');
+    const img = document.getElementById('cvPreviewImg');
+    const zoomLabel = document.getElementById('cvZoomLevel');
+    const btnIn = document.getElementById('cvZoomIn');
+    const btnOut = document.getElementById('cvZoomOut');
+    const btnReset = document.getElementById('cvZoomReset');
+    const downloadLink = document.getElementById('cvDownloadLink');
+    const tabs = document.querySelectorAll('#cvModal .cv-tab');
+
+    const MIN = 0.5;
+    const MAX = 4;
+    const STEP = 0.5;
+    const CLICK_LEVELS = [1, 1.8, 2.6];
+    let scale = 1;
+
+    function getBaseWidth() {
+      const inner = frame.clientWidth - 16;
+      if (inner > 0) return inner;
+      return Math.min(window.innerWidth * 0.85, 760);
+    }
+
+    function applyZoom(next, clientX, clientY) {
+      const prevScale = scale;
+      scale = Math.min(MAX, Math.max(MIN, Math.round(next * 100) / 100));
+
+      const rect = frame.getBoundingClientRect();
+      const pointerX = clientX != null ? clientX - rect.left : frame.clientWidth / 2;
+      const pointerY = clientY != null ? clientY - rect.top : frame.clientHeight / 2;
+
+      const contentX = (frame.scrollLeft + pointerX) / prevScale;
+      const contentY = (frame.scrollTop + pointerY) / prevScale;
+
+      const targetWidth = Math.round(getBaseWidth() * scale);
+      img.style.setProperty('width', `${targetWidth}px`, 'important');
+      zoomLabel.textContent = `${Math.round(scale * 100)}%`;
+      frame.classList.toggle('is-zoomed', scale > 1);
+
+      if (scale <= 1) {
+        frame.scrollLeft = 0;
+        frame.scrollTop = 0;
+      } else {
+        frame.scrollLeft = contentX * scale - pointerX;
+        frame.scrollTop = contentY * scale - pointerY;
+      }
+    }
+
+    btnIn.addEventListener('click', () => applyZoom(scale + STEP));
+    btnOut.addEventListener('click', () => applyZoom(scale - STEP));
+    btnReset.addEventListener('click', () => applyZoom(1));
+
+    frame.addEventListener('wheel', (e) => {
+      if (!e.ctrlKey && scale === 1) return;
+      e.preventDefault();
+      applyZoom(scale + (e.deltaY < 0 ? 0.25 : -0.25), e.clientX, e.clientY);
+    }, { passive: false });
+
+    let pointerDown = false;
+    let moved = false;
+    let startX = 0, startY = 0, startLeft = 0, startTop = 0;
+
+    frame.addEventListener('pointerdown', (e) => {
+      if (e.button !== 0) return;
+      pointerDown = true;
+      moved = false;
+      startX = e.clientX;
+      startY = e.clientY;
+      startLeft = frame.scrollLeft;
+      startTop = frame.scrollTop;
+    });
+
+    window.addEventListener('pointermove', (e) => {
+      if (!pointerDown) return;
+      const dx = e.clientX - startX;
+      const dy = e.clientY - startY;
+      if (Math.hypot(dx, dy) > 6) moved = true;
+      if (moved && scale > 1) {
+        frame.classList.add('is-dragging');
+        frame.scrollLeft = startLeft - dx;
+        frame.scrollTop = startTop - dy;
+      }
+    });
+
+    window.addEventListener('pointerup', (e) => {
+      if (!pointerDown) return;
+      pointerDown = false;
+      frame.classList.remove('is-dragging');
+      if (!moved && e.target === img) {
+        const next = CLICK_LEVELS.find((lvl) => lvl > scale + 0.05) ?? 1;
+        applyZoom(next, e.clientX, e.clientY);
+      }
+    });
+
+    img.addEventListener('load', () => applyZoom(1));
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        tabs.forEach((t) => {
+          t.classList.toggle('active', t === tab);
+          t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+        });
+        img.src = tab.dataset.cvSrc;
+        img.alt = tab.dataset.cvAlt;
+        downloadLink.href = tab.dataset.cvDownload;
+        applyZoom(1);
+      });
+    });
+
+    applyZoom(1);
+  })();
+</script>
+  <!-- =========================================================
+       شاشة الانتقال بين الصفحات (تعرض اسم الصفحة ووصفها المختصر)
+       تقرأ النص تلقائياً من data-transition-title وdata-transition-desc
+       الموجودة على أي رابط داخل الموقع.
+       ========================================================= -->
+  <div id="pageTransition" class="page-transition" aria-hidden="true">
+    <div class="page-transition-card">
+      <span class="transition-badge"><i class="bi bi-compass"></i> جاري فتح الصفحة</span>
+      <h2 id="transitionTitle" class="transition-title">مشاريعي</h2>
+      <p id="transitionDesc" class="transition-desc">الآن سوف تفتح صفحة مشاريعي وفيها كل الأعمال والتطبيقات التي قمت ببرمجتها</p>
+      <div class="transition-line"><span></span></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       نافذة عرض الصور بالحجم الكامل (Lightbox) للشهادات وصور المشاريع
+       ========================================================= -->
+  <div id="imageLightbox" class="custom-modal" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+    <div class="custom-modal-backdrop" data-close-modal></div>
+    <div class="custom-modal-dialog lightbox-dialog">
+      <button type="button" class="modal-close-btn" data-close-modal aria-label="إغلاق النافذة">
+        <i class="bi bi-x-lg"></i>
+      </button>
+      <img id="lightboxImage" src="" alt="">
+      <div class="lightbox-meta">
+        <h5 id="lightboxTitle"></h5>
+        <p id="lightboxCaption"></p>
+      </div>
+    </div>
+  </div>
+  <!-- =========================================================
+       بداية التذييل (Footer)
+       ========================================================= -->
+  <footer>
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+      <p class="mb-0">جميع الحقوق محفوظة © 2026 <span>قاسم</span></p>
+      <div class="footer-links">
+        <a href="about.html" data-transition-title="من أنا" data-transition-desc="النبذة الشخصية ومعلومات التواصل واللغات">من أنا</a>
+        <a href="courses.html" data-transition-title="دوراتي وشهاداتي" data-transition-desc="الشهادات التعليمية ودورات اللغات والبرمجة والحاسب">دوراتي</a>
+        <a href="skills.html" data-transition-title="مهاراتي" data-transition-desc="بعض من الأشياء التي أجيد عملها ولا امتلك شهادات او دورات لها سوى بعض الاساسيات لعملها">مهاراتي</a>
+        <a href="hobbies.html" data-transition-title="هواياتي" data-transition-desc="بعض الأشياء التي اقضي بها معضم وقتي بعيد عن البرمجه والعمل">هواياتي</a>
+        <a href="projects.html" data-transition-title="مشاريعي" data-transition-desc="الآن سوف تفتح صفحة مشاريعي وفيها كل التطبيقات والأعمال">مشاريعي</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- زر العودة إلى أعلى الصفحة -->
+  <button class="top-btn" id="topBtn" type="button" aria-label="العودة إلى الأعلى">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- مكتبات JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- ملف السكربت المشترك لجميع الصفحات -->
+  <script src="js/main.js"></script>
+</body>
+</html>

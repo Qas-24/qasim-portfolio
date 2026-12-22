@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="المعلومات الشخصية لقاسم، التخصص والمجال، الموقع، اللغات بمستويات واضحة، وأزرار التواصل المباشر عبر الواتساب والبريد.">
+  <title> من أنا | قاسم عبدالله </title>
+
+  <!-- مكتبة Bootstrap 5 نسخة RTL -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+  <!-- أيقونات Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- خط Cairo من Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- مكتبة حركات التمرير AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- ملف التنسيقات المشترك لجميع صفحات الموقع -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+  <!-- =========================================================
+       بداية شريط التنقل العلوي (Navbar)
+       لإضافة زر صفحة جديدة مستقبلاً: انسخ أحد عناصر <li class="nav-item">
+       وعدّل الرابط href والنص وسمتي data-transition-title وdata-transition-desc.
+       لحذف أي زر: احذف عنصر <li> الخاص به فقط.
+       ========================================================= -->
+  <nav class="navbar navbar-expand-lg fixed-top" aria-label="التنقل الرئيسي">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"
+         data-transition-title="الرئيسية"
+         data-transition-desc="العودة إلى الصفحة الرئيسية لموقع قاسم">قاسم<span>.</span></a>
+
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="فتح القائمة">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <!-- زر صفحة: الرئيسية -->
+          <li class="nav-item">
+            <a class="nav-link" href="index.html"
+               data-transition-title="الرئيسية"
+               data-transition-desc="نبذة سريعة عن قاسم وأبرز المهارات والشهادات والمشاريع">الرئيسية</a>
+          </li>
+          <!-- زر صفحة: من أنا -->
+          <li class="nav-item">
+            <a class="nav-link active" href="about.html" aria-current="page"
+               data-transition-title="من أنا"
+               data-transition-desc="النبذة الشخصية ومعلومات التواصل واللغات التي يمتلكها قاسم عبدالله">من أنا</a>
+          </li>
+          <!-- زر صفحة: دوراتي -->
+          <li class="nav-item">
+            <a class="nav-link" href="courses.html"
+               data-transition-title="دوراتي وشهاداتي"
+               data-transition-desc="استعراض الشهادات التعليمية ودورات اللغات والبرمجة والحاسب وورش العمل">دوراتي</a>
+          </li>
+          <!-- زر صفحة: مهاراتي -->
+          <li class="nav-item">
+            <a class="nav-link" href="skills.html"
+               data-transition-title="مهاراتي"
+               data-transition-desc="بعض من الأشياء التي أجيد عملها ولا امتلك شهادات او دورات لها سوى بعض الاساسيات لعملها">مهاراتي</a>
+          </li>
+          <!-- زر صفحة: هواياتي -->
+          <li class="nav-item">
+            <a class="nav-link" href="hobbies.html"
+               data-transition-title="هواياتي"
+               data-transition-desc="بعض الأشياء التي اقضي بها معضم وقتي بعيد عن البرمجه والعمل">هواياتي</a>
+          </li>
+          <!-- زر صفحة: مشاريعي -->
+          <li class="nav-item">
+            <a class="nav-link" href="projects.html"
+               data-transition-title="مشاريعي"
+               data-transition-desc="الآن سوف تفتح صفحة مشاريعي وفيها الأعمال والتطبيقات التي قمت ببرمجتها">مشاريعي</a>
+          </li>
+        </ul>
+
+        <!-- زر تواصل معي: ينقل مباشرة إلى قسم التواصل في آخر الصفحة الرئيسية -->
+        <a href="index.html#contact" class="btn main-btn" data-transition-title="تواصل معي" data-transition-desc="الانتقال إلى قسم التواصل المباشر عبر البريد الإلكتروني أو الواتساب في آخر الصفحة الرئيسية">
+          تواصل معي <i class="bi bi-chat-dots ms-1"></i>
+        </a>
+      </div>
+    </div>
+  </nav>
+  <!-- نهاية شريط التنقل العلوي -->
+
+  <!-- =========================================================
+       صفحة: من أنا (معلومات قاسم الشخصية والتواصل واللغات)
+       ========================================================= -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-title mb-0" data-aos="fade-up">
+        <span>البطاقة التعريفية</span>
+        <h1>من أنا...</h1>
+        <p>نبذة واضحة عن قاسم  عبدالله وتخصصه وموقعه واللغات التي يتقنها وطرق التواصل المباشرة معه.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pt-4">
+    <div class="container">
+      <div class="row g-4 align-items-stretch">
+
+        <!-- بطاقة الاسم والتخصص والوصف -->
+        <div class="col-lg-7" data-aos="fade-up">
+          <div class="about-box h-100">
+            <span class="welcome mb-3"><i class="bi bi-person-badge"></i> الملف الشخصي</span>
+            <h2 class="text-white fw-bold mb-3">قاسم عبدالله</h2>
+            <p class="lead-role">مطور تطبيقات ومواقع والعاب | مهتم بالتقنية والمهارات التطبيقية والتواصل الشامل</p>
+            <p>
+              أعمل على تطوير تطبيقات عملية باستخدام <strong>Flutter</strong> و<strong>Dart</strong>
+              وبناء صفحات ويب حديثة وسهلة القراءة والتصفح. أؤمن بأن قيمة الموظف أو المطور
+              تزداد حين يجمع بين الدقة التقنية والقدرة على التنفيذ اليدوي المنظم والتواصل
+              الفعّال مع مختلف فئات المجتمع بما في ذلك لغة الإشارة.
+            </p>
+            <p class="mb-0">
+              أحرص على توثيق مشاريعي وشهاداتي بشكل منظم لتسهيل التقييم المهني
+              من قِبل مسؤولي الموارد البشرية وأصحاب المشاريع.
+            </p>
+          </div>
+        </div>
+
+        <!-- بطاقة التواصل المباشر والموقع -->
+        <div class="col-lg-5" data-aos="fade-up">
+          <div class="contact-box h-100">
+            <h4 class="text-white fw-bold mb-4">بيانات التواصل والموقع</h4>
+
+            <!-- عدّل رقم الجوال والبريد والموقع من هنا -->
+            <div class="contact-info">
+              <i class="bi bi-telephone"></i>
+              <div>
+                <h6>رقم الجوال</h6>
+                <p>+966 53 554 0932</p>
+              </div>
+            </div>
+
+            <div class="contact-info">
+              <i class="bi bi-envelope"></i>
+              <div>
+                <h6>البريد الإلكتروني</h6>
+                <p>qasmaltryky1@gmail.com</p>
+              </div>
+            </div>
+
+            <div class="contact-info">
+              <i class="bi bi-geo-alt"></i>
+              <div>
+                <h6>الموقع / مكان السكن</h6>
+                <p>الأحساء - المملكة العربية السعودية</p>
+              </div>
+            </div>
+
+            <!-- أيقونات الانتقال المباشر إلى الواتساب والبريد والحسابات -->
+            <div class="social-links mt-3">
+              <a href="https://wa.me/966535540932" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب" class="wa-icon">
+                <i class="bi bi-whatsapp"></i>
+              </a>
+              <a href="mailto:qasmaltryky1@gmail" aria-label="تواصل عبر البريد الإلكتروني">
+                <i class="bi bi-envelope"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/قاسم-عبد-الله-625009444" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="https://github.com/Qas-24" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="bi bi-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- =========================================================
+           قسم اللغات التي يمتلكها قاسم (بمستويات لفظية معتمدة في السير الذاتية)
+           لإضافة لغة جديدة: انسخ إحدى بطاقات <div class="col-md-4"> وعدّل الاسم والمستوى.
+           ========================================================= -->
+      <div class="mt-5" data-aos="fade-up">
+        <div class="row-section-header">
+          <div>
+            <h3><i class="bi bi-translate"></i> اللغات</h3>
+            <p>اللغات التي اجيد التحدث بها ومستوى اتقاني لها </p>
+          </div>
+        </div>
+        <hr class="section-divider">
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="info-tile">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="mb-0">اللغة العربية</h5>
+                <span class="level-badge level-excellent">اللغة الأم</span>
+              </div>
+              <p class="mb-0">قراءة وكتابة وتحدث بطلاقة في السياقات المهنية والأكاديمية.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="info-tile">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="mb-0">اللغة الإنجليزية</h5>
+                <span class="level-badge level-good"> جيد إلى جيد جدا</span>
+              </div>
+              <p class="mb-0">اجيد التحدث والكتابه والقراءه بالغه الانجليزيه مع شهاده معتمده من المؤسسه العامة لتدريب التقني والمهني.</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="info-tile">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="mb-0">لغة الإشارة</h5>
+                <span class="level-badge level-good">جيد</span>
+              </div>
+              <p class="mb-0">قدرة تواصلية عملية تدعم الشمولية وخدمة المستفيدين.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       شاشة الانتقال بين الصفحات (تعرض اسم الصفحة ووصفها المختصر)
+       تقرأ النص تلقائياً من data-transition-title وdata-transition-desc
+       الموجودة على أي رابط داخل الموقع.
+       ========================================================= -->
+  <div id="pageTransition" class="page-transition" aria-hidden="true">
+    <div class="page-transition-card">
+      <span class="transition-badge"><i class="bi bi-compass"></i> جاري فتح الصفحة</span>
+      <h2 id="transitionTitle" class="transition-title">مشاريعي</h2>
+      <p id="transitionDesc" class="transition-desc">الآن سوف تفتح صفحة مشاريعي وفيها كل الأعمال والتطبيقات التي قمت ببرمجتها</p>
+      <div class="transition-line"><span></span></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       نافذة عرض الصور بالحجم الكامل (Lightbox) للشهادات وصور المشاريع
+       ========================================================= -->
+  <div id="imageLightbox" class="custom-modal" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+    <div class="custom-modal-backdrop" data-close-modal></div>
+    <div class="custom-modal-dialog lightbox-dialog">
+      <button type="button" class="modal-close-btn" data-close-modal aria-label="إغلاق النافذة">
+        <i class="bi bi-x-lg"></i>
+      </button>
+      <img id="lightboxImage" src="" alt="">
+      <div class="lightbox-meta">
+        <h5 id="lightboxTitle"></h5>
+        <p id="lightboxCaption"></p>
+      </div>
+    </div>
+  </div>
+  <!-- =========================================================
+       بداية التذييل (Footer)
+       ========================================================= -->
+  <footer>
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+      <p class="mb-0">جميع الحقوق محفوظة © 2026 <span>قاسم</span></p>
+      <div class="footer-links">
+        <a href="about.html" data-transition-title="من أنا" data-transition-desc=" النبذة الشخصية والتخصص واللغات وطرق التواصل المباشرة مع قاسم عبدالله">من أنا</a>
+        <a href="courses.html" data-transition-title="دوراتي وشهاداتي" data-transition-desc="الشهادات التعليمية ودورات اللغات والبرمجة والحاسب">دوراتي</a>
+        <a href="skills.html" data-transition-title="مهاراتي" data-transition-desc="بعض من الأشياء التي أجيد عملها ولا امتلك شهادات او دورات لها سوى بعض الاساسيات لعملها">مهاراتي</a>
+        <a href="hobbies.html" data-transition-title="هواياتي" data-transition-desc=" بعض الأشياء التي اقضي بها معضم وقتي بعيد عن البرمجه والعملاً">هواياتي</a>
+        <a href="projects.html" data-transition-title="مشاريعي" data-transition-desc="الآن سوف تفتح صفحة مشاريعي وفيها كل التطبيقات والأعمال">مشاريعي</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- زر العودة إلى أعلى الصفحة -->
+  <button class="top-btn" id="topBtn" type="button" aria-label="العودة إلى الأعلى">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  <!-- مكتبات JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- ملف السكربت المشترك لجميع الصفحات -->
+  <script src="js/main.js"></script>
+</body>
+</html>

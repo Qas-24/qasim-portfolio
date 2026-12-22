@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="7 مشاريع لقاسم، كل مشروع في قسم مستقل يضم الاسم والوصف و4 صور توضيحية من داخل المشروع مع وصف تحت كل صورة.">
+  <title>مشاريعي | قاسم عبدالله</title>
+
+  <!-- مكتبة Bootstrap 5 نسخة RTL -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+  <!-- أيقونات Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- خط Cairo من Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- مكتبة حركات التمرير AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- ملف التنسيقات المشترك لجميع صفحات الموقع -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="projects">
+  <!-- =========================================================
+       بداية شريط التنقل العلوي (Navbar)
+       لإضافة زر صفحة جديدة مستقبلاً: انسخ أحد عناصر <li class="nav-item">
+       وعدّل الرابط href والنص وسمتي data-transition-title وdata-transition-desc.
+       لحذف أي زر: احذف عنصر <li> الخاص به فقط.
+       ========================================================= -->
+  <nav class="navbar navbar-expand-lg fixed-top" aria-label="التنقل الرئيسي">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"
+         data-transition-title="الرئيسية"
+         data-transition-desc="العودة إلى الصفحة الرئيسية لموقع قاسم">قاسم<span>.</span></a>
+
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="فتح القائمة">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <!-- زر صفحة: الرئيسية -->
+          <li class="nav-item">
+            <a class="nav-link" href="index.html"
+               data-transition-title="الرئيسية"
+               data-transition-desc="نبذة سريعة عن قاسم وأبرز المهارات والشهادات والمشاريع">الرئيسية</a>
+          </li>
+          <!-- زر صفحة: من أنا -->
+          <li class="nav-item">
+            <a class="nav-link" href="about.html"
+               data-transition-title="من أنا"
+               data-transition-desc="النبذة الشخصية والتخصص واللغات وطرق التواصل المباشرة مع قاسم">من أنا</a>
+          </li>
+          <!-- زر صفحة: دوراتي -->
+          <li class="nav-item">
+            <a class="nav-link" href="courses.html"
+               data-transition-title="دوراتي وشهاداتي"
+               data-transition-desc="استعراض الشهادات التعليمية ودورات اللغات والبرمجة والحاسب وورش العمل">دوراتي</a>
+          </li>
+          <!-- زر صفحة: مهاراتي -->
+          <li class="nav-item">
+            <a class="nav-link" href="skills.html"
+               data-transition-title="مهاراتي"
+               data-transition-desc="بعض من الأشياء التي أجيد عملها ولا امتلك شهادات او دورات لها سوى بعض الاساسيات لعملها">مهاراتي</a>
+          </li>
+          <!-- زر صفحة: هواياتي -->
+          <li class="nav-item">
+            <a class="nav-link" href="hobbies.html"
+               data-transition-title="هواياتي"
+               data-transition-desc="بعض الأشياء التي اقضي بها معضم وقتي بعيد عن البرمجه والعملً">هواياتي</a>
+          </li>
+          <!-- زر صفحة: مشاريعي -->
+          <li class="nav-item">
+            <a class="nav-link active" href="projects.html" aria-current="page"
+               data-transition-title="مشاريعي"
+               data-transition-desc="الآن سوف تفتح صفحة مشاريعي وفيها الأعمال والتطبيقات التي قمت ببرمجتها">مشاريعي</a>
+          </li>
+        </ul>
+
+        <!-- زر تواصل معي: ينقل مباشرة إلى قسم التواصل في آخر الصفحة الرئيسية -->
+        <a href="index.html#contact" class="btn main-btn" data-transition-title="تواصل معي" data-transition-desc="الانتقال إلى قسم التواصل المباشر عبر البريد الإلكتروني أو الواتساب في آخر الصفحة الرئيسية">
+          تواصل معي <i class="bi bi-chat-dots ms-1"></i>
+        </a>
+      </div>
+    </div>
+  </nav>
+  <!-- نهاية شريط التنقل العلوي -->
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-title mb-0" data-aos="fade-up">
+        <span>معرض التطبيقات والأعمال</span>
+        <h1>مشاريع تمت برمجتها </h1>
+        <p>بعض المشاريع التي قمت بتصميمها وتنفيذها بنفسي بمساعدة برامج الذكاء الاصطناعي لتسريع وتيرة العمل .</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pt-4">
+    <div class="container d-flex flex-column gap-5">
+      <!-- =========================================================
+           بداية المشروع رقم 1: تطبيق السيرة الذاتية بـ Flutter
+           مفصول بالكامل داخل حاوية مستقلة حتى لا تتداخل المشاريع أبداً.
+           ========================================================= -->
+      <article class="project-showcase" id="project-1" data-aos="fade-up">
+        <div class="row g-4 align-items-start">
+          <!-- عمود اسم المشروع ووصفه والتقنيات -->
+          <div class="col-lg-5">
+            <span class="project-number">المشروع 01</span>
+            <h2 class="project-showcase-title">تطبيق السيرة الذاتية بـ Flutter</h2>
+            <p class="project-showcase-desc">تطبيق جوال تم بناؤه باستخدام Flutter ولغة Dart لعرض السيرة الذاتية، المهارات، الشهادات، والمشاريع بطريقة مرتبة وسريعة التصفح.</p>
+            <div class="mb-3">
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+              <span class="tag">Mobile UI</span>
+            </div>
+            <p class="shot-hint mb-0">
+              <i class="bi bi-zoom-in"></i> اضغط على أي صورة من صور المشروع لعرضها بالحجم الكامل.
+            </p>
+          </div>
+
+          <!-- عمود صور المشروع (4 صور جاهزة ويمكنك إضافة الخامسة بنسخ عمود واحد) -->
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <!-- صورة 1 داخل المشروع 1: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p1.jpg"
+                        data-title="تطبيق السيرة الذاتية بـ Flutter — الشاشة الرئيسية"
+                        data-caption="الواجهة الافتتاحية للتطبيق تعرض سيرة ذاتية.">
+                  <img src="assets/projects/p1.jpg" alt="تطبيق السيرة الذاتية بـ Flutter - الشاشة الرئيسية">
+                  <figcaption>
+                    <h6>الشاشة الرئيسية</h6>
+                    <p>الواجهة الافتتاحية للتطبيق وملخص التعريف.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <!-- صورة 2 داخل المشروع 1: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p2.jpg"
+                        data-title="تطبيق السيرة الذاتية  --- القائمة الجانبية"
+                        data-caption="عرض اقسام التطبيق وصفحاته.">
+                  <img src="assets/projects/p2.jpg" alt="تطبيق السيرة الذاتية  --- القائمة الجانبية">
+                  <figcaption>
+                    <h6>القائمة الجانبية</h6>
+                    <p>عرض اقسام التطبيق وصفحاته.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <!-- صورة 3 داخل المشروع 1: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p4.jpg"
+                        data-title="تطبيق السيرة الذاتية بـ Flutter — معرض الشهادات"
+                        data-caption="استعراض الدورات والشهادات حسب التصنيف.">
+                  <img src="assets/projects/p4.jpg" alt="تطبيق السيرة الذاتية بـ Flutter - معرض الشهادات">
+                  <figcaption>
+                    <h6>معرض الشهادات</h6>
+                    <p>استعراض الدورات والشهادات حسب التصنيف.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <!-- صورة 4 داخل المشروع 1: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p3.jpg"
+                        data-title="تطبيق السيرة الذاتية بـ Flutter — شاشة التواصل"
+                        data-caption="أزرار اتصال وبريد وواتساب مباشرة.">
+                  <img src="assets/projects/p3.jpg" alt="تطبيق السيرة الذاتية بـ Flutter - شاشة التواصل">
+                  <figcaption>
+                    <h6>شاشة التواصل</h6>
+                    <p>أزرار اتصال وبريد وواتساب مباشرة.</p>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <!-- نهاية المشروع رقم 1 -->
+
+      <!-- =========================================================
+           بداية المشروع رقم 2: موقع السيرة الذاتية متعدد الصفحات
+           مفصول بالكامل داخل حاوية مستقلة حتى لا تتداخل المشاريع أبداً.
+           ========================================================= -->
+      <article class="project-showcase" id="project-2" data-aos="fade-up">
+        <div class="row g-4 align-items-start">
+          <!-- عمود اسم المشروع ووصفه والتقنيات -->
+          <div class="col-lg-5">
+            <span class="project-number">المشروع 02</span>
+            <h2 class="project-showcase-title">موقع السيرة الذاتية</h2>
+            <p class="project-showcase-desc">موقع ويب متكامل يفصل كل قسم في صفحة مستقلة </p>
+            <div class="mb-3">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+             
+            </div>
+            <p class="shot-hint mb-0">
+              <i class="bi bi-zoom-in"></i> اضغط على أي صورة من صور المشروع لعرضها بالحجم الكامل.
+            </p>
+          </div>
+
+          <!-- عمود صور المشروع (4 صور جاهزة ويمكنك إضافة الخامسة بنسخ عمود واحد) -->
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <!-- صورة 1 داخل المشروع 2: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p6.jpg"
+                        data-title="موقع السيرة الذاتية متعدد الصفحات — الصفحة الرئيسية"
+                        data-caption="النبذة المختصرة وزر معاينة السيرة الذاتية.">
+                  <img src="assets/projects/p6.jpg" alt="موقع السيرة الذاتية متعدد الصفحات - الصفحة الرئيسية">
+                  <figcaption>
+                    <h6>واجهة الموقع </h6>
+                    <p>النبذة المختصرة وزر معاينة السيرة الذاتية.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <!-- صورة 2 داخل المشروع 2: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p5.jpg"
+                        data-title="موقع السيرة الذاتية  —  تقسيم الصفحات"
+                        data-caption="نبذة عن ترتيب الصفحات وكيف تم عرظ العناصر.">
+                  <img src="assets/projects/p5.jpg" alt="موقع السيرة الذاتية  —  تقسيم الصفحات">
+                  <figcaption>
+                    <h6>نبذه عن تصميم  الصفحات</h6>
+                    <p>نبذة عن ترتيب الصفحات وكيف تم عرظ العناصر.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <!-- صورة 3 داخل المشروع 2: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p7.jpg"
+                        data-title="موقع السيرة الذاتية  —  القائمة الجانبيه"
+                        data-caption="قائمه جانبيه تعرض الصفحات التي في الموقع.">
+                  <img src="assets/projects/p7.jpg" alt="موقع السيرة الذاتية  —  القائمة الجانبيه">
+                  <figcaption>
+                    <h6>تفاصيل الموقع </h6>
+                    <p>قائمه جانبيه تعرض الصفحات التي في الموقع.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <!-- صورة 4 داخل المشروع 2: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p8.jpg"
+                        data-title="موقع السيرة الذاتية  —  صفحة التواصل"
+                        data-caption="صفحة تعرض معلومات التواصل مع ازرار مختصره لذهاب الى البريد والواتساب بسرعه.">
+                  <img src="assets/projects/p8.jpg" alt="موقع السيرة الذاتية  —  صفحة التواصل">
+                  <figcaption>
+                    <h6>صفحة التواصل  </h6>
+                    <p>صفحة تعرض معلومات التواصل مع ازرار مختصره لذهاب الى البريد والواتساب بسرعه.</p>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <!-- نهاية المشروع رقم 2 -->
+
+      <!-- =========================================================
+           بداية المشروع رقم 3: المشروع الثالث — تطبيق تنظيم المهام اليومية
+           مفصول بالكامل داخل حاوية مستقلة حتى لا تتداخل المشاريع أبداً.
+           ========================================================= -->
+      <article class="project-showcase" id="project-3" data-aos="fade-up">
+        <div class="row g-4 align-items-start">
+          <!-- عمود اسم المشروع ووصفه والتقنيات -->
+          <div class="col-lg-5">
+            <span class="project-number">المشروع 03</span>
+            <h2 class="project-showcase-title">تطبيق تنظيم المهام</h2>
+            <p class="project-showcase-desc">تطبيق بسيط يحتوي على صفحات متنوعه تلبي جميع احتياجاتي في تطبيق واحد.</p>
+            <div class="mb-3">
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+              <span class="tag">Local Storage</span>
+            </div>
+            <p class="shot-hint mb-0">
+              <i class="bi bi-zoom-in"></i> اضغط على أي صورة من صور المشروع لعرضها بالحجم الكامل.
+            </p>
+          </div>
+
+          <!-- عمود صور المشروع (4 صور جاهزة ويمكنك إضافة الخامسة بنسخ عمود واحد) -->
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <!-- صورة 1 داخل المشروع 3: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p9.jpg"
+                        data-title="تطبيق المهام — الصفحة الرئيسية"
+                        data-caption="شاشة بسيطه تحتوي على تقويم وقسم يعرض المهام التي تم كتابتها">
+                  <img src="assets/projects/p9.jpg" alt="تطبيق المهام — الصفحة الرئيسية">
+                  <figcaption>
+                    <h6>الصفحه الرئيسية </h6>
+                    <p>شاشة بسيطه تحتوي على تقويم وقسم يعرض المهام التي تم كتابتها</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <!-- صورة 2 داخل المشروع 3: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/10.jpg"
+                        data-title="تطبيق المهام — القائمة الجانبية"
+                        data-caption="قائمه تعرض مستوى الانجاز مع ازرار صفحات اخرى.">
+                  <img src="assets/projects/10.jpg" alt="تطبيق المهام — القائمة الجانبية">
+                  <figcaption>
+                    <h6>القائمة الجانبية</h6>
+                    <p>قائمه تعرض مستوى الانجاز مع ازرار صفحات اخرى.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <!-- صورة 3 داخل المشروع 3: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p13.jpg"
+                        data-title="تطبيق المهام — صفحة المواعيد"
+                        data-caption="صفحة بسيطه يتم كتابة المواعيد المهمه واختيار مستوى الاهميه للموعد وبعدها يتم حفظه ووضع علامة او مستوى الاهميه في التقويم الذي في الصفحه الرئيسيه لتذكره.">
+                  <img src="assets/projects/p13.jpg" alt="تطبيق المهام — صفحة المواعيد">
+                  <figcaption>
+                    <h6>صفحة المواعيد</h6>
+                    <p>صفحة بسيطه يتم كتابة المواعيد المهمه واختيار مستوى الاهميه للموعد وبعدها يتم حفظه ووضع علامة او مستوى الاهميه في التقويم الذي في الصفحه الرئيسيه لتذكره.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <!-- صورة 4 داخل المشروع 3: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p12.jpg"
+                        data-title="تطبيق المهام — نشاط عقلي"
+                        data-caption="صفحة تعرض الغاز عشوائيه ومجموعة مسائل رياضيه لحلها .">
+                  <img src="assets/projects/p12.jpg" alt="تطبيق المهام — نشاط عقلي">
+                  <figcaption>
+                    <h6>نشاط عقلي</h6>
+                    <p>صفحة تعرض الغاز عشوائيه ومجموعة مسائل رياضيه لحلها .</p>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <!-- نهاية المشروع رقم 3 -->
+
+      <!-- =========================================================
+           بداية المشروع رقم 4: المشروع الرابع — نظام أرشفة الشهادات والدورات
+           مفصول بالكامل داخل حاوية مستقلة حتى لا تتداخل المشاريع أبداً.
+           ========================================================= -->
+      <article class="project-showcase" id="project-4" data-aos="fade-up">
+        <div class="row g-4 align-items-start">
+          <!-- عمود اسم المشروع ووصفه والتقنيات -->
+          <div class="col-lg-5">
+            <span class="project-number">المشروع 04</span>
+            <h2 class="project-showcase-title">قالب مطعم</h2>
+            <p class="project-showcase-desc">قالب مصمم بطريقة مميزه ومبتكره يناسب جميع المشاريع التي تقدم المشاريب والماكولات.</p>
+            <div class="mb-3">
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+              <span class="tag">Local Storage</span>
+            </div>
+            <p class="shot-hint mb-0">
+              <i class="bi bi-zoom-in"></i> اضغط على أي صورة من صور المشروع لعرضها بالحجم الكامل.
+            </p>
+          </div>
+
+          <!-- عمود صور المشروع (4 صور جاهزة ويمكنك إضافة الخامسة بنسخ عمود واحد) -->
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <!-- صورة 1 داخل المشروع 4: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p15.jpg"
+                        data-title="تطبيق المطاعم  — الشاشة الرئيسية والمنتجات "
+                        data-caption="شاشة تعرض قائمة الوجبات وشريط بحث بالاضافه الى شريط تنقل بتصميم يحمل طابع المطاعم.">
+                  <img src="assets/projects/p15.jpg" alt="تطبيق المطاعم  — الشاشة الرئيسية والمنتجات ">
+                  <figcaption>
+                    <h6>الشاشة الرئيسية والمنتجات </h6>
+                    <p>شاشة تعرض قائمة الوجبات وشريط بحث بالاضافه الى شريط تنقل بتصميم يحمل طابع المطاعم.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <!-- صورة 2 داخل المشروع 4: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p14.jpg"
+                        data-title="تطبيق المطاعم  — القائمه الجانبية"
+                        data-caption="تعرض اشياء بسيطه مثل طلباتك ولتغيير  لون التطبيق من الفاتح للغامق ولتغيير لغة التطبيق.">
+                  <img src="assets/projects/p14.jpg" alt="تطبيق المطاعم  — القائمه الجانبية">
+                  <figcaption>
+                    <h6>القائمه الجانبية</h6>
+                    <p>تعرض اشياء بسيطه مثل طلباتك ولتغيير  لون التطبيق من الفاتح للغامق ولتغيير لغة التطبيق.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <!-- صورة 3 داخل المشروع 4: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p17.jpg"
+                        data-title="تطبيق المطاعم  — ملف الحساب"
+                        data-caption="اثناء التسجيل في التطبيق تحصل على ملف خاص فيك يحفظ طلباتك ونقاطك بالاضافه الى عنوانك لتوصيل الطلبات.">
+                  <img src="assets/projects/p17.jpg" alt="تطبيق المطاعم  — ملف الحساب">
+                  <figcaption>
+                    <h6>ملف الحساب</h6>
+                    <p>اثناء التسجيل في التطبيق تحصل على ملف خاص فيك يحفظ طلباتك ونقاطك بالاضافه الى عنوانك لتوصيل الطلبات.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <!-- صورة 4 داخل المشروع 4: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/16.jpg"
+                        data-title="تطبيق المطاعم  — عجلة الحظ والنقاط"
+                        data-caption="فكره بسيطه لجعل العلماء اكثر رضا عن التطبيق من خلال توفير خصومات ونظام نقاط لاستبدالها بوجبه او خصم.">
+                  <img src="assets/projects/16.jpg" alt="تطبيق المطاعم  — عجلة الحظ والنقاط">
+                  <figcaption>
+                    <h6>عجلة الحظ والنقاط</h6>
+                    <p>فكره بسيطه لجعل العلماء اكثر رضا عن التطبيق من خلال توفير خصومات ونظام نقاط لاستبدالها بوجبه او خصم.</p>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <!-- نهاية المشروع رقم 4 -->
+
+      <!-- =========================================================
+           بداية المشروع رقم 5: المشروع الخامس — دليل إرشادي بلغة الإشارة
+           مفصول بالكامل داخل حاوية مستقلة حتى لا تتداخل المشاريع أبداً.
+           ========================================================= -->
+      <article class="project-showcase" id="project-5" data-aos="fade-up">
+        <div class="row g-4 align-items-start">
+          <!-- عمود اسم المشروع ووصفه والتقنيات -->
+          <div class="col-lg-5">
+            <span class="project-number">المشروع 05</span>
+            <h2 class="project-showcase-title">تطبيق للمؤسسات الصغيره</h2>
+            <p class="project-showcase-desc">تطبيق يستهدف المؤسسات والمشاريع الصغيره ويوفر لهم بعض المزايا التي يحتاجون للوصول لها بسرعه وسلاسه.</p>
+            <div class="mb-3">
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+              <span class="tag">Local Storage</span>
+            </div>
+            <p class="shot-hint mb-0">
+              <i class="bi bi-zoom-in"></i> اضغط على أي صورة من صور المشروع لعرضها بالحجم الكامل.
+            </p>
+          </div>
+
+          <!-- عمود صور المشروع (4 صور جاهزة ويمكنك إضافة الخامسة بنسخ عمود واحد) -->
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <!-- صورة 1 داخل المشروع 5: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p18.jpg"
+                        data-title="تطبيق للمؤسسات — الواجهه الرئيسية"
+                        data-caption="واجهة تعرض تقويم وتاريخ اليوم مع قسم للمواعيد والمهام الحاليه بالضافه الى شريط تنقل بانميشن جميل.">
+                  <img src="assets/projects/p18.jpg" alt=" تطبيق للمؤسسات — الواجهه الرئيسية">
+                  <figcaption>
+                    <h6>الواجهه الرئيسية</h6>
+                    <p>واجهة تعرض تقويم وتاريخ اليوم مع قسم للمواعيد والمهام الحاليه بالضافه الى شريط تنقل بانميشن جميل.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <!-- صورة 2 داخل المشروع 5: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p19.jpg"
+                        data-title="تطبيق للمؤسسات — الواجهه الرئيسية"
+                        data-caption="قائمه تعرض خيارات اضافيه ومتنوعه تفيد اصحاب المؤسسات.">
+                  <img src="assets/projects/p19.jpg" alt="تطبيق للمؤسسات — الواجهه الرئيسية">
+                  <figcaption>
+                    <h6>قائمة جانبية</h6>
+                    <p>قائمه تعرض خيارات اضافيه ومتنوعه تفيد اصحاب المؤسسات.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <!-- صورة 3 داخل المشروع 5: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p20.jpg"
+                        data-title="تطبيق للمؤسسات — شؤؤن الموظفين "
+                        data-caption="صفحة للموظفين الذين يعملون في المؤسسه مع معلوماتهم الشخصيه والرواتب">
+                  <img src="assets/projects/p20.jpg" alt="تطبيق للمؤسسات — شؤؤن الموظفين ">
+                  <figcaption>
+                    <h6>شؤؤن الموظفين </h6>
+                    <p>صفحة للموظفين الذين يعملون في المؤسسه مع معلوماتهم الشخصيه والرواتب</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <!-- صورة 4 داخل المشروع 5: لإضافة صورة خامسة انسخ هذا العمود -->
+              <div class="col-sm-6">
+                <figure class="shot-card lightbox-trigger mb-0" tabindex="0" role="button"
+                        data-img="assets/projects/p21.jpg"
+                        data-title="تطبيق للمؤسسات — ادارة المصاريف"
+                        data-caption="صفحة مبسطه لكتابة  المصاريف وفواتير اي منتج يتم شراءه للمؤسسه.">
+                  <img src="assets/projects/p21.jpg" alt="تطبيق للمؤسسات — ادارة المصاريف">
+                  <figcaption>
+                    <h6>ادارة المصاريف </h6>
+                    <p>صفحة مبسطه لكتابة  المصاريف وفواتير اي منتج يتم شراءه للمؤسسه.</p>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <!-- نهاية المشروع رقم 5 -->
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       شاشة الانتقال بين الصفحات (تعرض اسم الصفحة ووصفها المختصر)
+       تقرأ النص تلقائياً من data-transition-title وdata-transition-desc
+       الموجودة على أي رابط داخل الموقع.
+       ========================================================= -->
+  <div id="pageTransition" class="page-transition" aria-hidden="true">
+    <div class="page-transition-card">
+      <span class="transition-badge"><i class="bi bi-compass"></i> جاري فتح الصفحة</span>
+      <h2 id="transitionTitle" class="transition-title">مشاريعي</h2>
+      <p id="transitionDesc" class="transition-desc">الآن سوف تفتح صفحة مشاريعي وفيها كل الأعمال والتطبيقات التي قمت ببرمجتها</p>
+      <div class="transition-line"><span></span></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       نافذة عرض الصور بالحجم الكامل (Lightbox) للشهادات وصور المشاريع
+       ========================================================= -->
+  <div id="imageLightbox" class="custom-modal" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+    <div class="custom-modal-backdrop" data-close-modal></div>
+    <div class="custom-modal-dialog lightbox-dialog">
+      <button type="button" class="modal-close-btn" data-close-modal aria-label="إغلاق النافذة">
+        <i class="bi bi-x-lg"></i>
+      </button>
+      <img id="lightboxImage" src="" alt="">
+      <div class="lightbox-meta">
+        <h5 id="lightboxTitle"></h5>
+        <p id="lightboxCaption"></p>
+      </div>
+    </div>
+  </div>
+  <!-- =========================================================
+       بداية التذييل (Footer)
+       ========================================================= -->
+  <footer>
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+      <p class="mb-0">جميع الحقوق محفوظة © 2026 <span>قاسم</span></p>
+      <div class="footer-links">
+        <a href="about.html" data-transition-title="من أنا" data-transition-desc="النبذة الشخصية ومعلومات التواصل واللغات">من أنا</a>
+        <a href="courses.html" data-transition-title="دوراتي وشهاداتي" data-transition-desc="الشهادات التعليمية ودورات اللغات والبرمجة والحاسب">دوراتي</a>
+        <a href="skills.html" data-transition-title="مهاراتي" data-transition-desc="14 مهارة متنوعة بمستويات واضحة وسهلة القراءة">مهاراتي</a>
+        <a href="hobbies.html" data-transition-title="هواياتي" data-transition-desc="18 هواية واهتماماً شخصياً وعملياً">هواياتي</a>
+        <a href="projects.html" data-transition-title="مشاريعي" data-transition-desc="الآن سوف تفتح صفحة مشاريعي وفيها كل التطبيقات والأعمال">مشاريعي</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- زر العودة إلى أعلى الصفحة -->
+  <button class="top-btn" id="topBtn" type="button" aria-label="العودة إلى الأعلى">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- مكتبات JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- ملف السكربت المشترك لجميع الصفحات -->
+  <script src="js/main.js"></script>
+</body>
+</html>
